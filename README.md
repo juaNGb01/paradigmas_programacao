@@ -87,9 +87,3 @@ O código-fonte está organizado em **7 seções**:
 
 ---
 
-## Arquivos do Repositório
-
-- [`jogo_da_velha.pl`](jogo_da_velha.pl) — Código-fonte completo em SWI-Prolog.
-- [`paradigma_trabalho_2026_2.pdf`](paradigma_trabalho_2026_2.pdf) — Enunciado do trabalho prático.
-- [`roteiro_apresentacao_3_pessoas.docx`](roteiro_apresentacao_3_pessoas.docx) / [`roteiro_apresentacao_3_pessoas.pdf`](roteiro_apresentacao_3_pessoas.pdf) — Roteiro de apresentação dividido para 3 integrantes.
-- [`prompt_slides.md`](prompt_slides.md) — Prompt base para geração dos slides de apoio.
